@@ -1,0 +1,47 @@
+{
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false,
+    "files.encoding": "utf8",
+    "files.eol": "\r\n",
+    "files.exclude": {
+        "**/.git": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "Termo/Library/": true,
+        "Termo/Temp/": true,
+        "Termo/Logs/": true,
+        "Termo/UserSettings/": true,
+        "Termo/obj/": true
+    },
+    "search.exclude": {
+        "Termo/Library/": true,
+        "Termo/Temp/": true,
+        "Termo/Logs/": true,
+        "Termo/UserSettings/": true,
+        "**/node_modules": true
+    },
+    "omnisharp.useModernNet": true,
+    "dotnet.defaultSolution": "Termo/Termo.sln",
+    "todo-highlight.keywords": [
+        {
+            "text": "TODO:",
+            "color": "#fff",
+            "backgroundColor": "#ff8c00",
+            "isWholeLine": false
+        },
+        {
+            "text": "FIXME:",
+            "color": "#fff",
+            "backgroundColor": "#cc0000",
+            "isWholeLine": false
+        },
+        {
+            "text": "HACK:",
+            "color": "#fff",
+            "backgroundColor": "#9900cc",
+            "isWholeLine": false
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "name": "RagazziStudios.Termo.Editor",
+    "rootNamespace": "RagazziStudios.Termo.Editor",
+    "references": [
+        "RagazziStudios.Termo.Domain",
+        "RagazziStudios.Termo.Application",
+        "RagazziStudios.Core.Domain",
+        "RagazziStudios.Core.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

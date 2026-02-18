@@ -1,0 +1,20 @@
+{
+    "name": "RagazziStudios.Termo.Application",
+    "rootNamespace": "RagazziStudios.Termo.Application",
+    "references": [
+        "RagazziStudios.Termo.Domain",
+        "RagazziStudios.Core.Domain",
+        "RagazziStudios.Core.Infrastructure",
+        "RagazziStudios.Core.Application",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
